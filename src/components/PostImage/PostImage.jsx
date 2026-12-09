@@ -7,6 +7,7 @@ const ALLOWED_HOSTS = new Set([
   "images.pexels.com",
   "example.com",
   "res.cloudinary.com",
+  "pub-d6c15762508145b89fc474261deb839d.r2.dev",
   "homepage-related.s3.us-west-1.amazonaws.com",
   "image-store-api.onrender.com",
   "gallery.cyanli.com",
